@@ -1,0 +1,27 @@
+<svg width="760" height="560" viewBox="0 0 760 560" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Online learning workspace</title>
+  <desc id="desc">A colorful illustration of a laptop dashboard, books, and learning progress cards.</desc>
+  <rect width="760" height="560" rx="48" fill="#E0F2FE"/>
+  <circle cx="634" cy="106" r="64" fill="#FDBA74"/>
+  <circle cx="112" cy="456" r="82" fill="#A7F3D0"/>
+  <rect x="118" y="104" width="520" height="336" rx="28" fill="#0F172A"/>
+  <rect x="146" y="136" width="464" height="244" rx="18" fill="#F8FAFC"/>
+  <rect x="178" y="172" width="178" height="28" rx="14" fill="#38BDF8"/>
+  <rect x="178" y="224" width="132" height="18" rx="9" fill="#CBD5E1"/>
+  <rect x="178" y="258" width="188" height="18" rx="9" fill="#CBD5E1"/>
+  <rect x="178" y="292" width="148" height="18" rx="9" fill="#CBD5E1"/>
+  <rect x="414" y="174" width="148" height="112" rx="18" fill="#10B981"/>
+  <path d="M478 207L524 234L478 261V207Z" fill="white"/>
+  <rect x="414" y="314" width="148" height="22" rx="11" fill="#FDBA74"/>
+  <rect x="152" y="410" width="452" height="30" rx="15" fill="#334155"/>
+  <rect x="262" y="452" width="232" height="30" rx="15" fill="#64748B"/>
+  <rect x="506" y="78" width="118" height="92" rx="20" fill="white"/>
+  <path d="M532 123L556 147L602 101" stroke="#10B981" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="66" y="184" width="116" height="148" rx="20" fill="#FFFFFF"/>
+  <rect x="88" y="212" width="72" height="12" rx="6" fill="#F97316"/>
+  <rect x="88" y="244" width="58" height="12" rx="6" fill="#94A3B8"/>
+  <rect x="88" y="274" width="74" height="12" rx="6" fill="#94A3B8"/>
+  <rect x="582" y="348" width="96" height="126" rx="18" fill="#FFFFFF"/>
+  <rect x="606" y="376" width="48" height="48" rx="24" fill="#38BDF8"/>
+  <rect x="604" y="442" width="52" height="12" rx="6" fill="#94A3B8"/>
+</svg>
